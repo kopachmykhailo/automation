@@ -1,0 +1,16 @@
+{
+  "name": "lab7-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:variant8": "playwright test tests/key-presses-variant8.spec.ts",
+    "test:demo": "playwright test tests/forms.spec.ts tests/tables.spec.ts tests/dialogs.spec.ts tests/files.spec.ts tests/tabs-and-frames.spec.ts tests/dynamic-loading.spec.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "typescript": "^5.9.3"
+  }
+}
