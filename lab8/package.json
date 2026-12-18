@@ -1,0 +1,17 @@
+{
+  "name": "lab8-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:stability": "playwright test --workers=4 --repeat-each=5",
+    "test:variant8": "playwright test tests/performance-glitch.spec.ts",
+    "test:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "typescript": "^5.9.3"
+  }
+}
